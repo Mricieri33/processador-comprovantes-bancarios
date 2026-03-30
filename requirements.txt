@@ -1,0 +1,4 @@
+pypdf
+ocrmypdf
+PyMuPDF
+regex
